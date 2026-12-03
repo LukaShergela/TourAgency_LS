@@ -1,0 +1,4 @@
+C:\Users\lukas\source\repos\TourAgency_LS\TourAgency.Entities\obj\Debug\net10.0\TourAgency.Entities.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lukas\source\repos\TourAgency_LS\TourAgency.Entities\obj\Debug\net10.0\TourAgency.Entities.AssemblyInfoInputs.cache
+C:\Users\lukas\source\repos\TourAgency_LS\TourAgency.Entities\obj\Debug\net10.0\TourAgency.Entities.AssemblyInfo.cs
+C:\Users\lukas\source\repos\TourAgency_LS\TourAgency.Entities\obj\Debug\net10.0\TourAgency.Entities.csproj.CoreCompileInputs.cache
