@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="TourAgency.Entities/TourAgency.Entities.csproj" />
+  <Project Path="TourAgency.Repositories/TourAgency.Repositories.csproj" />
+  <Project Path="TourAgency.Tests/TourAgency.Tests.csproj" Id="88785682-7a80-40cc-9759-9d9993846b36" />
+</Solution>
